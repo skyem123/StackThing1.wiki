@@ -1,0 +1,1 @@
+This stack based system has a concept of types, the main reason is because it allows the size of stack elements to be determined.
